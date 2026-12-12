@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Pengaturan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container no-bottom-nav">
+    <!-- Top Header -->
+    <header class="settings-header">
+      <a href="profil.html" class="icon-btn" aria-label="Kembali ke Profil">
+        <img src="asset/back.jpg" alt="Kembali" width="24" height="24" class="icon-img">
+      </a>
+      <h1>Pengaturan</h1>
+    </header>
+
+    <!-- Pusat Akun -->
+    <a href="#" class="accounts-center-card js-setting" data-label="Pusat Akun">
+      <div class="accounts-center-left">
+        <img src="asset/account-user.jpg" alt="Pusat Akun" width="24" height="24" class="icon-img" style="margin-top:2px;">
+        <div>
+          <div class="accounts-center-title">Pusat Akun</div>
+          <div class="accounts-center-desc">Kata sandi, keamanan, detail pribadi, pengalaman terhubung, preferensi iklan</div>
+        </div>
+      </div>
+      <div class="meta-wordmark">
+        <img src="asset/meta-white.jpg" alt="Meta" width="18" height="12" class="icon-img">
+        <span>Meta</span>
+      </div>
+    </a>
+
+    <!-- Settings Menu List -->
+    <main class="settings-list">
+      <button class="settings-item js-setting" data-label="Pengawasan untuk Akun Remaja">
+        <img src="asset/set-teen.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Pengawasan untuk Akun Remaja</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Ikuti dan undang teman">
+        <img src="asset/set-invite.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Ikuti dan undang teman</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Notifikasi">
+        <img src="asset/set-notif.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Notifikasi</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Tersimpan">
+        <img src="asset/set-saved.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Tersimpan</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Disukai">
+        <img src="asset/set-liked.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Disukai</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Arsipkan">
+        <img src="asset/set-archive.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Arsipkan</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Privasi">
+        <img src="asset/set-privacy.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Privasi</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Preferensi konten">
+        <img src="asset/set-content.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Preferensi konten</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Status akun">
+        <img src="asset/account-user.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Status akun</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Berbagi lintas profil">
+        <img src="asset/set-crosspost.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Berbagi lintas profil</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Pengaturan selengkapnya">
+        <img src="asset/settings.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Pengaturan selengkapnya</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Bantuan">
+        <img src="asset/set-help.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Bantuan</span>
+      </button>
+
+      <button class="settings-item js-setting" data-label="Tentang">
+        <img src="asset/set-about.jpg" alt="" width="24" height="24" class="icon-img">
+        <span>Tentang</span>
+      </button>
+    </main>
+
+    <!-- Bottom Account Actions -->
+    <footer class="settings-footer-actions">
+      <button class="settings-action-link text-blue js-setting" data-label="Beralih akun">Beralih akun</button>
+      <button class="settings-action-link text-red js-setting" data-label="Logout">Logout</button>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      document.querySelectorAll('.js-setting').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          toast.textContent = 'Membuka: ' + this.dataset.label;
+          toast.classList.add('show');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

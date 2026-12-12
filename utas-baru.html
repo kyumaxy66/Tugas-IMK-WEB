@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Utas baru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container no-bottom-nav compose-page">
+    <!-- Top Bar -->
+    <header class="compose-header">
+      <div class="compose-header-left">
+        <a href="index.html" class="icon-btn" aria-label="Tutup">
+          <img src="asset/close.jpg" alt="Tutup" width="24" height="24" class="icon-img">
+        </a>
+        <h1 class="compose-title">Utas baru</h1>
+      </div>
+
+      <button class="icon-btn" id="draftBtn" aria-label="Draf">
+        <img src="asset/drafts.jpg" alt="Draf" width="22" height="22" class="icon-img">
+      </button>
+    </header>
+
+    <!-- Composer Area -->
+    <main class="compose-body">
+      <div class="compose-row">
+        <div class="compose-left-col">
+          <div class="avatar">
+            <img src="asset/avatar-default.jpg" alt="kyumaxy">
+          </div>
+          <div class="thread-line"></div>
+          <div class="avatar avatar-sm" style="margin-top:8px;opacity:0.45;">
+            <img src="asset/avatar-default.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="compose-main">
+          <div class="compose-user-row">
+            <span class="post-username">kyumaxy</span>
+            <button type="button" class="compose-topic-btn" id="topicBtn">› Tambahkan topik</button>
+          </div>
+
+          <textarea id="threadInput" class="compose-textarea" rows="3" placeholder="Apa yang baru?" autofocus></textarea>
+
+          <div class="compose-tools">
+            <button type="button" class="compose-tool-btn" aria-label="Gambar">
+              <img src="asset/tool-image.jpg" alt="Gambar" width="20" height="20" class="icon-img">
+            </button>
+            <button type="button" class="compose-tool-btn" aria-label="GIF">
+              <img src="asset/tool-gif.jpg" alt="GIF" width="20" height="20" class="icon-img">
+            </button>
+            <button type="button" class="compose-tool-btn" aria-label="Stiker">
+              <img src="asset/tool-sticker.jpg" alt="Stiker" width="20" height="20" class="icon-img">
+            </button>
+            <button type="button" class="compose-tool-btn" aria-label="Audio">
+              <img src="asset/tool-audio.jpg" alt="Audio" width="20" height="20" class="icon-img">
+            </button>
+            <button type="button" class="compose-tool-btn" aria-label="Jajak pendapat">
+              <img src="asset/like.jpg" alt="Jajak pendapat" width="20" height="20" class="icon-img">
+            </button>
+            <button type="button" class="compose-tool-btn" aria-label="Lainnya">
+              <img src="asset/tool-more.jpg" alt="Lainnya" width="20" height="20" class="icon-img">
+            </button>
+          </div>
+
+          <button type="button" class="compose-add-thread" id="addThreadBtn">
+            <span>Tambahkan ke utas</span>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Compose Controls -->
+    <footer class="compose-footer">
+      <button type="button" class="compose-options-btn" id="optionsBtn">
+        <img src="asset/post-options.jpg" alt="Opsi postingan" width="20" height="20" class="icon-img">
+        <span>Opsi postingan</span>
+      </button>
+
+      <button type="button" class="btn-post" id="postBtn" disabled>Posting</button>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const textarea = document.getElementById('threadInput');
+      const postBtn = document.getElementById('postBtn');
+      const toast = document.getElementById('toast');
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2000);
+      }
+
+      textarea.addEventListener('input', function () {
+        this.style.height = 'auto';
+        this.style.height = this.scrollHeight + 'px';
+        const hasText = this.value.trim().length > 0;
+        postBtn.disabled = !hasText;
+        postBtn.classList.toggle('ready', hasText);
+      });
+
+      postBtn.addEventListener('click', function () {
+        if (!textarea.value.trim()) return;
+        showToast('Utas berhasil diposting!');
+        setTimeout(() => {
+          window.location.href = 'index.html';
+        }, 900);
+      });
+
+      document.getElementById('topicBtn').addEventListener('click', () => showToast('Fitur topik segera hadir'));
+      document.getElementById('optionsBtn').addEventListener('click', () => showToast('Siapa saja dapat membalas'));
+      document.getElementById('draftBtn').addEventListener('click', () => showToast('Belum ada draf tersimpan'));
+    })();
+  </script>
+</body>
+</html>

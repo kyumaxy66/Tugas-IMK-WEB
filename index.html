@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-header home-header" id="homeHeader">
+      <a href="pengaturan.html" class="icon-btn" aria-label="Menu Pengaturan" title="Pengaturan">
+        <img src="asset/menu.jpg" alt="Menu" width="24" height="24" class="icon-img">
+      </a>
+
+      <a href="index.html" class="logo-center" aria-label="Threads Home">
+        <img src="asset/threads-logo.jpg" alt="Threads" width="30" height="30" class="icon-img">
+      </a>
+
+      <div></div>
+    </header>
+
+    <!-- Quick Compose Bar -->
+    <a href="utas-baru.html" class="quick-compose">
+      <div class="avatar" aria-hidden="true">
+        <img src="asset/avatar-default.jpg" alt="kyumaxy">
+      </div>
+      <div class="quick-compose-text">
+        <span class="quick-compose-user">kyumaxy</span>
+        <span class="quick-compose-placeholder">Apa yang baru?</span>
+      </div>
+    </a>
+
+    <!-- Feed List -->
+    <main class="feed-list" id="feedList">
+      <!-- Post 1 -->
+      <article class="post-card">
+        <div class="post-left-col">
+          <div class="avatar-wrap">
+            <div class="avatar">
+              <img src="asset/avatar-laras.jpg" alt="laras_giza">
+            </div>
+            <span class="avatar-plus-badge">+</span>
+          </div>
+          <div class="thread-line"></div>
+        </div>
+
+        <div class="post-main">
+          <div class="post-header">
+            <div class="post-author-meta">
+              <span class="post-username">laras_giza</span>
+              <span class="post-time">21 jam</span>
+            </div>
+            <button class="post-more-btn" aria-label="Opsi lainnya">
+              <img src="asset/more-dots.jpg" alt="Lainnya" width="18" height="18" class="icon-img">
+            </button>
+          </div>
+
+          <p class="post-text">LAH SELAMA INI???????? Oh my god🥹 pantes lah aneh semua anak sekarang</p>
+
+          <!-- Quoted Post Card -->
+          <div class="quote-card">
+            <div class="quote-header">
+              <div class="quote-avatar" style="background: radial-gradient(circle, #ff3b30, #5c0000);"></div>
+              <span class="post-username">indonesianpopbase</span>
+              <img src="asset/verified.jpg" alt="Terverifikasi" width="15" height="15" class="verified-badge icon-img">
+              <span class="post-time">1 hari</span>
+            </div>
+            <p class="post-text">IPA, IPS, and Bahasa majors will return in the 2027/2028 academic year.</p>
+            <div class="quote-media">
+              <svg viewBox="0 0 420 225" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi siswa SMA berseragam putih abu-abu">
+                <defs>
+                  <linearGradient id="bgClassroom" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#3c4b33"/>
+                    <stop offset="100%" stop-color="#1e241b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="225" fill="url(#bgClassroom)"/>
+                <rect x="0" y="135" width="420" height="90" fill="#2c3527"/>
+                <g transform="translate(26, 48)">
+                  <circle cx="32" cy="22" r="14" fill="#d7a885"/>
+                  <path d="M12 40h40l5 45H7z" fill="#f1f1ef"/>
+                  <path d="M11 85h42l4 56H7z" fill="#9fb2aa"/>
+                </g>
+                <g transform="translate(105, 42)">
+                  <circle cx="34" cy="22" r="15" fill="#e1b694"/>
+                  <path d="M12 41h44l5 48H7z" fill="#f6f6f4"/>
+                  <path d="M10 89h48l4 58H6z" fill="#a8bab2"/>
+                </g>
+                <g transform="translate(185, 38)">
+                  <circle cx="35" cy="22" r="15" fill="#d9ac8a"/>
+                  <path d="M13 42h44l5 50H8z" fill="#ffffff"/>
+                  <path d="M11 92h48l4 58H7z" fill="#96aba2"/>
+                </g>
+                <g transform="translate(265, 44)">
+                  <circle cx="34" cy="22" r="15" fill="#cfa07d"/>
+                  <path d="M12 41h44l5 48H7z" fill="#f3f3f1"/>
+                  <path d="M10 89h48l4 58H6z" fill="#a2b4ac"/>
+                </g>
+                <g transform="translate(340, 40)">
+                  <circle cx="32" cy="22" r="15" fill="#dca984"/>
+                  <path d="M11 41h42l5 48H6z" fill="#f7f7f5"/>
+                  <path d="M9 89h46l4 58H5z" fill="#9eb1a8"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="post-actions">
+            <button class="action-btn js-like" data-count="11800">
+              <img src="asset/like.jpg" alt="Suka" width="19" height="19" class="icon-img">
+              <span>11,8RB</span>
+            </button>
+            <button class="action-btn">
+              <img src="asset/comment.jpg" alt="Komentar" width="19" height="19" class="icon-img">
+              <span>898</span>
+            </button>
+            <button class="action-btn js-repost" data-count="645">
+              <img src="asset/repost.jpg" alt="Posting ulang" width="19" height="19" class="icon-img">
+              <span>645</span>
+            </button>
+            <button class="action-btn js-share">
+              <img src="asset/share.jpg" alt="Bagikan" width="19" height="19" class="icon-img">
+              <span>252</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="post-card">
+        <div class="post-left-col">
+          <div class="avatar-wrap">
+            <div class="avatar">
+              <img src="asset/avatar-default.jpg" alt="abnatasha">
+            </div>
+            <span class="avatar-plus-badge">+</span>
+          </div>
+          <div class="thread-line"></div>
+        </div>
+
+        <div class="post-main">
+          <div class="post-header">
+            <div class="post-author-meta">
+              <span class="post-username">abnatasha</span>
+              <span class="post-time">16 jam</span>
+            </div>
+            <button class="post-more-btn" aria-label="Opsi lainnya">
+              <img src="asset/more-dots.jpg" alt="Lainnya" width="18" height="18" class="icon-img">
+            </button>
+          </div>
+
+          <p class="post-text">Unpopular opinion—as someone with a background in educational psychology.. sbnrnya Kurikulum Merdeka yg diusung Nadiem itu sgt bagus. Hanya saja, kondisi pendidikan di Indonesia yg (sayangnya) blm siap.
+
+Ada tulisan bagus bgt terkait KuMer dari salah satu dosenku dulu, menarik bgt buat dibaca: <a href="#" class="post-link">instagram.com/p/DYb...</a></p>
+
+          <!-- Carousel -->
+          <div class="post-carousel">
+            <div class="carousel-slide">
+              <svg viewBox="0 0 280 180" width="100%" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#0d0d0d"/>
+                <text x="16" y="28" fill="#f3f5f7" font-size="12" font-family="sans-serif">@ninoaditomo</text>
+                <rect x="178" y="16" width="84" height="22" rx="11" fill="#ffffff"/>
+                <text x="220" y="30" text-anchor="middle" fill="#101010" font-size="9" font-weight="700" font-family="sans-serif">@ninoaditomo</text>
+                <text x="48" y="110" fill="#ffffff" font-size="24" font-weight="800" font-family="sans-serif">BAGAIMANA</text>
+                <text x="48" y="142" fill="#f2c94c" font-size="24" font-weight="800" font-family="sans-serif">NADIEM</text>
+              </svg>
+            </div>
+            <div class="carousel-slide">
+              <svg viewBox="0 0 280 180" width="100%" xmlns="http://www.w3.org/2000/svg">
+                <rect width="280" height="180" fill="#121212"/>
+                <text x="20" y="55" fill="#e5e5e5" font-size="13" font-family="sans-serif">Pasti banyak yang setuju</text>
+                <text x="20" y="75" fill="#e5e5e5" font-size="13" font-family="sans-serif">kalau Nadiem membawa ide</text>
+                <text x="20" y="95" fill="#e5e5e5" font-size="13" font-family="sans-serif">pendidikan yang progresif.</text>
+                <text x="20" y="132" fill="#ffffff" font-size="13" font-weight="700" font-family="sans-serif">Tapi <tspan fill="#f2c94c">apa yang terjadi?</tspan></text>
+                <text x="20" y="152" fill="#f2c94c" font-size="13" font-weight="700" font-family="sans-serif">Nadiem s...</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="post-actions">
+            <button class="action-btn js-like" data-count="1420">
+              <img src="asset/like.jpg" alt="Suka" width="19" height="19" class="icon-img">
+              <span>1,4RB</span>
+            </button>
+            <button class="action-btn">
+              <img src="asset/comment.jpg" alt="Komentar" width="19" height="19" class="icon-img">
+              <span>124</span>
+            </button>
+            <button class="action-btn js-repost" data-count="210">
+              <img src="asset/repost.jpg" alt="Posting ulang" width="19" height="19" class="icon-img">
+              <span>210</span>
+            </button>
+            <button class="action-btn js-share">
+              <img src="asset/share.jpg" alt="Bagikan" width="19" height="19" class="icon-img">
+              <span>89</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="post-card">
+        <div class="post-left-col">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background: linear-gradient(135deg, #4b3869, #8d6cab);">
+              <span style="font-weight:700;font-size:15px;">Y</span>
+            </div>
+            <span class="avatar-plus-badge">+</span>
+          </div>
+          <div class="thread-line"></div>
+        </div>
+
+        <div class="post-main">
+          <div class="post-header">
+            <div class="post-author-meta">
+              <span class="post-username">loxeyuna</span>
+              <span class="post-time">5 jam</span>
+            </div>
+            <button class="post-more-btn" aria-label="Opsi lainnya">
+              <img src="asset/more-dots.jpg" alt="Lainnya" width="18" height="18" class="icon-img">
+            </button>
+          </div>
+
+          <p class="post-text">Cuaca sore ini enak banget buat ngopi sambil ngerjain tugas web responsif ☕✨</p>
+
+          <div class="post-actions">
+            <button class="action-btn js-like" data-count="342">
+              <img src="asset/like.jpg" alt="Suka" width="19" height="19" class="icon-img">
+              <span>342</span>
+            </button>
+            <button class="action-btn">
+              <img src="asset/comment.jpg" alt="Komentar" width="19" height="19" class="icon-img">
+              <span>28</span>
+            </button>
+            <button class="action-btn js-repost" data-count="19">
+              <img src="asset/repost.jpg" alt="Posting ulang" width="19" height="19" class="icon-img">
+              <span>19</span>
+            </button>
+            <button class="action-btn js-share">
+              <img src="asset/share.jpg" alt="Bagikan" width="19" height="19" class="icon-img">
+              <span>12</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 4 -->
+      <article class="post-card">
+        <div class="post-left-col">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background: linear-gradient(135deg, #1b4965, #62b6cb);">
+              <span style="font-weight:700;font-size:15px;">W</span>
+            </div>
+            <span class="avatar-plus-badge">+</span>
+          </div>
+        </div>
+
+        <div class="post-main">
+          <div class="post-header">
+            <div class="post-author-meta">
+              <span class="post-username">wira.ty</span>
+              <span class="post-time">3 jam</span>
+            </div>
+            <button class="post-more-btn" aria-label="Opsi lainnya">
+              <img src="asset/more-dots.jpg" alt="Lainnya" width="18" height="18" class="icon-img">
+            </button>
+          </div>
+
+          <p class="post-text">Tips belajar CSS biar makin rapi: mulai dari mobile-first, pakai CSS variables untuk warna dan jarak, lalu atur breakpoint secukupnya aja. Simpel dan gampang di-maintain!</p>
+
+          <div class="post-actions">
+            <button class="action-btn js-like" data-count="518">
+              <img src="asset/like.jpg" alt="Suka" width="19" height="19" class="icon-img">
+              <span>518</span>
+            </button>
+            <button class="action-btn">
+              <img src="asset/comment.jpg" alt="Komentar" width="19" height="19" class="icon-img">
+              <span>47</span>
+            </button>
+            <button class="action-btn js-repost" data-count="93">
+              <img src="asset/repost.jpg" alt="Posting ulang" width="19" height="19" class="icon-img">
+              <span>93</span>
+            </button>
+            <button class="action-btn js-share">
+              <img src="asset/share.jpg" alt="Bagikan" width="19" height="19" class="icon-img">
+              <span>34</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 5 -->
+      <article class="post-card">
+        <div class="post-left-col">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background: linear-gradient(135deg, #2d3142, #4f5d75);">
+              <span style="font-weight:700;font-size:15px;">D</span>
+            </div>
+            <span class="avatar-plus-badge">+</span>
+          </div>
+        </div>
+
+        <div class="post-main">
+          <div class="post-header">
+            <div class="post-author-meta">
+              <span class="post-username">drumboi</span>
+              <span class="post-time">1 jam</span>
+            </div>
+            <button class="post-more-btn" aria-label="Opsi lainnya">
+              <img src="asset/more-dots.jpg" alt="Lainnya" width="18" height="18" class="icon-img">
+            </button>
+          </div>
+
+          <p class="post-text">Scroll ke bawah untuk menyembunyikan navbar di menu Home, lalu scroll ke atas lagi untuk memunculkannya kembali.</p>
+
+          <div class="post-actions">
+            <button class="action-btn js-like" data-count="76">
+              <img src="asset/like.jpg" alt="Suka" width="19" height="19" class="icon-img">
+              <span>76</span>
+            </button>
+            <button class="action-btn">
+              <img src="asset/comment.jpg" alt="Komentar" width="19" height="19" class="icon-img">
+              <span>9</span>
+            </button>
+            <button class="action-btn js-repost" data-count="11">
+              <img src="asset/repost.jpg" alt="Posting ulang" width="19" height="19" class="icon-img">
+              <span>11</span>
+            </button>
+            <button class="action-btn js-share">
+              <img src="asset/share.jpg" alt="Bagikan" width="19" height="19" class="icon-img">
+              <span>5</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <!-- Floating New Thread Button (appears on scroll down) -->
+  <a href="utas-baru.html" class="fab-compose" id="fabCompose" aria-label="Utas baru" title="Utas baru">
+    <img src="asset/fab-plus.jpg" alt="Utas baru" width="24" height="24" class="icon-img">
+  </a>
+
+  <!-- Bottom Navbar -->
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi utama">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="nav-link active" aria-label="Home">
+        <img src="asset/nav-home-active.jpg" alt="Home" width="24" height="24" class="icon-img">
+      </a>
+      <a href="cari.html" class="nav-link" aria-label="Cari">
+        <img src="asset/nav-search.jpg" alt="Cari" width="24" height="24" class="icon-img">
+      </a>
+      <a href="utas-baru.html" class="nav-link" aria-label="Utas baru">
+        <span class="nav-create-pill">
+          <img src="asset/nav-plus.jpg" alt="Utas baru" width="20" height="20" class="icon-img">
+        </span>
+      </a>
+      <a href="aktivitas.html" class="nav-link" aria-label="Aktivitas">
+        <img src="asset/nav-heart.jpg" alt="Aktivitas" width="24" height="24" class="icon-img">
+        <span class="nav-dot"></span>
+      </a>
+      <a href="profil.html" class="nav-link" aria-label="Profil">
+        <img src="asset/nav-profile.jpg" alt="Profil" width="24" height="24" class="icon-img">
+      </a>
+    </div>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Hide header & bottom navbar on scroll down (leaving only floating compose button);
+    // show them on scroll up and keep them visible until scrolling down again.
+    (function () {
+      const homeHeader = document.getElementById('homeHeader');
+      const bottomNav = document.getElementById('bottomNav');
+      const fabCompose = document.getElementById('fabCompose');
+      let lastY = Math.max(0, window.scrollY);
+      let isHidden = false;
+      let ticking = false;
+
+      function hideBars() {
+        homeHeader.classList.add('header-hidden');
+        bottomNav.classList.add('nav-hidden');
+        fabCompose.classList.add('visible');
+        isHidden = true;
+      }
+
+      function showBars() {
+        homeHeader.classList.remove('header-hidden');
+        bottomNav.classList.remove('nav-hidden');
+        fabCompose.classList.remove('visible');
+        isHidden = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            const currentY = Math.max(0, window.scrollY);
+            const delta = currentY - lastY;
+
+            if (currentY <= 10) {
+              if (isHidden) showBars();
+              lastY = currentY;
+            } else if (delta > 8 && currentY > 40) {
+              if (!isHidden) hideBars();
+              lastY = currentY;
+            } else if (delta < -6) {
+              if (isHidden) showBars();
+              lastY = currentY;
+            }
+
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+
+      // Like & Repost interactive toggles
+      document.querySelectorAll('.js-like').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const liked = btn.classList.toggle('liked');
+          const img = btn.querySelector('img');
+          if (img) img.src = liked ? 'asset/like-active.jpg' : 'asset/like.jpg';
+        });
+      });
+
+      document.querySelectorAll('.js-repost').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const reposted = btn.classList.toggle('reposted');
+          const img = btn.querySelector('img');
+          if (img) img.src = reposted ? 'asset/repost-active.jpg' : 'asset/repost.jpg';
+        });
+      });
+
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      document.querySelectorAll('.js-share').forEach(btn => {
+        btn.addEventListener('click', () => {
+          toast.textContent = 'Tautan utas disalin';
+          toast.classList.add('show');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

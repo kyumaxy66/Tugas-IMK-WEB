@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Profil (kyumaxy)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Bar -->
+    <header class="profile-top-actions">
+      <button class="icon-btn" id="insightsBtn" aria-label="Insight">
+        <img src="asset/insights.jpg" alt="Insight" width="22" height="22" class="icon-img">
+      </button>
+
+      <div class="profile-top-right">
+        <a href="cari.html" class="icon-btn" aria-label="Cari">
+          <img src="asset/search-header.jpg" alt="Cari" width="22" height="22" class="icon-img">
+        </a>
+        <button class="icon-btn" id="igBtn" aria-label="Instagram">
+          <img src="asset/instagram.jpg" alt="Instagram" width="22" height="22" class="icon-img">
+        </button>
+        <a href="pengaturan.html" class="icon-btn" aria-label="Pengaturan">
+          <img src="asset/settings.jpg" alt="Pengaturan" width="22" height="22" class="icon-img">
+        </a>
+      </div>
+    </header>
+
+    <!-- Profile Hero -->
+    <section class="profile-hero">
+      <div>
+        <h1 class="profile-name">kyumaxy</h1>
+        <p class="profile-handle">kyumaxy</p>
+        <button type="button" class="profile-interest-btn" id="interestBtn">
+          <img src="asset/sparkle.jpg" alt="" width="14" height="14" class="icon-img">
+          <span>+ Tambahkan minat</span>
+        </button>
+        <p class="profile-followers">0 pengikut</p>
+      </div>
+
+      <div class="avatar avatar-lg" style="border: 1px solid var(--border-color);">
+        <img src="asset/avatar-profile.jpg" alt="kyumaxy">
+      </div>
+    </section>
+
+    <!-- Action Buttons -->
+    <div class="profile-btn-row">
+      <button type="button" class="btn-outline-dark" id="editProfileBtn">Edit profil</button>
+      <button type="button" class="btn-outline-dark" id="shareProfileBtn">Bagikan profil</button>
+    </div>
+
+    <!-- Profile Tabs -->
+    <div class="profile-tabs" role="tablist">
+      <button class="profile-tab active" data-tab="threads" role="tab" aria-selected="true">Threads</button>
+      <button class="profile-tab" data-tab="balasan" role="tab" aria-selected="false">Balasan</button>
+      <button class="profile-tab" data-tab="media" role="tab" aria-selected="false">Media</button>
+      <button class="profile-tab" data-tab="ulang" role="tab" aria-selected="false">Postingan ulang</button>
+    </div>
+
+    <!-- Tab Panels -->
+    <main>
+      <div class="profile-tab-panel active" id="tab-threads">
+        <div class="onboarding-header">
+          <span>Selesaikan profil Anda</span>
+          <span>3 lagi</span>
+        </div>
+
+        <div class="onboarding-grid">
+          <div class="onboarding-card">
+            <div class="onboarding-icon">
+              <img src="asset/onboard-write.jpg" alt="Buat utas" width="24" height="24" class="icon-img">
+            </div>
+            <h3>Buat utas</h3>
+            <p>Sampaikan apa yang Anda pikirkan atau bagikan sorotan terbaru.</p>
+            <a href="utas-baru.html" class="btn-pill-white">Buat</a>
+          </div>
+
+          <div class="onboarding-card">
+            <div class="onboarding-icon">
+              <img src="asset/onboard-follow.jpg" alt="Ikuti 10 profil" width="24" height="24" class="icon-img">
+            </div>
+            <h3>Ikuti 10 profil</h3>
+            <p>Isi kabar Anda dengan utas yang Anda minati.</p>
+            <a href="cari.html" class="btn-pill-white">Lihat profil</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-tab-panel" id="tab-balasan">
+        <div class="empty-tab-state">Belum ada balasan.</div>
+      </div>
+
+      <div class="profile-tab-panel" id="tab-media">
+        <div class="empty-tab-state">Belum ada media yang dibagikan.</div>
+      </div>
+
+      <div class="profile-tab-panel" id="tab-ulang">
+        <div class="empty-tab-state">Belum ada postingan ulang.</div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Bottom Navbar -->
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <img src="asset/nav-home.jpg" alt="Home" width="24" height="24" class="icon-img">
+      </a>
+      <a href="cari.html" class="nav-link" aria-label="Cari">
+        <img src="asset/nav-search.jpg" alt="Cari" width="24" height="24" class="icon-img">
+      </a>
+      <a href="utas-baru.html" class="nav-link" aria-label="Utas baru">
+        <span class="nav-create-pill">
+          <img src="asset/nav-plus.jpg" alt="Utas baru" width="20" height="20" class="icon-img">
+        </span>
+      </a>
+      <a href="aktivitas.html" class="nav-link" aria-label="Aktivitas">
+        <img src="asset/nav-heart.jpg" alt="Aktivitas" width="24" height="24" class="icon-img">
+      </a>
+      <a href="profil.html" class="nav-link active" aria-label="Profil">
+        <img src="asset/nav-profile-active.jpg" alt="Profil" width="24" height="24" class="icon-img">
+      </a>
+    </div>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.profile-tab');
+      const panels = document.querySelectorAll('.profile-tab-panel');
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', function () {
+          tabs.forEach(t => {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          panels.forEach(p => p.classList.remove('active'));
+
+          this.classList.add('active');
+          this.setAttribute('aria-selected', 'true');
+          document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+        });
+      });
+
+      document.getElementById('shareProfileBtn').addEventListener('click', () => showToast('Tautan profil kyumaxy disalin'));
+      document.getElementById('editProfileBtn').addEventListener('click', () => showToast('Mode edit profil'));
+      document.getElementById('interestBtn').addEventListener('click', () => showToast('Pilih minat Anda'));
+      document.getElementById('insightsBtn').addEventListener('click', () => showToast('Insight belum tersedia'));
+      document.getElementById('igBtn').addEventListener('click', () => showToast('Terhubung ke Instagram @kyumaxy'));
+    })();
+  </script>
+</body>
+</html>

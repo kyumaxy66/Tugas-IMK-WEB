@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Aktivitas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="page-title-bar">
+      <h1 class="page-title">Aktivitas</h1>
+    </header>
+
+    <!-- Filter Pills -->
+    <div class="filter-pills" role="tablist" aria-label="Filter aktivitas">
+      <button class="filter-pill active" data-filter="semua" role="tab" aria-selected="true">Semua</button>
+      <button class="filter-pill" data-filter="mengikuti" role="tab" aria-selected="false">Mengikuti</button>
+      <button class="filter-pill" data-filter="percakapan" role="tab" aria-selected="false">Percakapan</button>
+      <button class="filter-pill" data-filter="penyebutan" role="tab" aria-selected="false">Penyebutan</button>
+    </div>
+
+    <main id="activityFeed">
+      <div class="activity-section" data-category="semua">
+        <h2 class="activity-group-title">Hari Ini</h2>
+        <div class="activity-item">
+          <div class="activity-icon-circle" aria-hidden="true">
+            <img src="asset/meta-blue.jpg" alt="Meta" width="22" height="14" class="icon-img">
+          </div>
+          <div class="activity-content">
+            Kami memperbarui pengaturan Anda setelah 1 akun ditambahkan ke Pusat Akun yang sama.<span class="activity-time">sekarang</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty-tab-state" id="emptyActivity" style="display:none;">
+        Belum ada aktivitas untuk kategori ini.
+      </div>
+    </main>
+  </div>
+
+  <!-- Bottom Navbar -->
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <img src="asset/nav-home.jpg" alt="Home" width="24" height="24" class="icon-img">
+      </a>
+      <a href="cari.html" class="nav-link" aria-label="Cari">
+        <img src="asset/nav-search.jpg" alt="Cari" width="24" height="24" class="icon-img">
+      </a>
+      <a href="utas-baru.html" class="nav-link" aria-label="Utas baru">
+        <span class="nav-create-pill">
+          <img src="asset/nav-plus.jpg" alt="Utas baru" width="20" height="20" class="icon-img">
+        </span>
+      </a>
+      <a href="aktivitas.html" class="nav-link active" aria-label="Aktivitas">
+        <img src="asset/nav-heart-active.jpg" alt="Aktivitas" width="24" height="24" class="icon-img">
+      </a>
+      <a href="profil.html" class="nav-link" aria-label="Profil">
+        <img src="asset/nav-profile.jpg" alt="Profil" width="24" height="24" class="icon-img">
+        <span class="nav-dot"></span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      const pills = document.querySelectorAll('.filter-pill');
+      const section = document.querySelector('.activity-section');
+      const emptyState = document.getElementById('emptyActivity');
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', function () {
+          pills.forEach(p => {
+            p.classList.remove('active');
+            p.setAttribute('aria-selected', 'false');
+          });
+          this.classList.add('active');
+          this.setAttribute('aria-selected', 'true');
+
+          const filter = this.dataset.filter;
+          const showAll = filter === 'semua';
+          section.style.display = showAll ? 'block' : 'none';
+          emptyState.style.display = showAll ? 'none' : 'block';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

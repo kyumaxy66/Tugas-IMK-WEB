@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads — Cari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="page-title-bar">
+      <h1 class="page-title">Cari</h1>
+    </header>
+
+    <div class="search-box-wrap">
+      <div class="search-input-box">
+        <img src="asset/search-input.jpg" alt="Cari" width="18" height="18" class="icon-img">
+        <input type="search" id="searchInput" placeholder="Cari" aria-label="Cari pengguna">
+      </div>
+    </div>
+
+    <main class="user-suggest-list" id="userList">
+      <div class="user-suggest-item" data-search="demongjr6 demongkw">
+        <div class="avatar">
+          <img src="asset/avatar-default.jpg" alt="demongjr6">
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">demongjr6</div>
+          <div class="user-suggest-sub">demongkw</div>
+          <div class="user-suggest-followers">4 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="loxeyuna yuna">
+        <div class="avatar" style="background: linear-gradient(135deg, #c98a76, #f0d3c6);">
+          <span style="font-weight:700;color:#2c1d18;">Y</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">loxeyuna</div>
+          <div class="user-suggest-sub">yuna</div>
+          <div class="user-suggest-followers">390 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="xinyu_01.12 星魚">
+        <div class="avatar" style="background: linear-gradient(135deg, #546672, #8e9eab);">
+          <span style="font-weight:700;">X</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">xinyu_01.12</div>
+          <div class="user-suggest-sub">星魚*. ✩*.</div>
+          <div class="user-suggest-followers">349 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="donnyo60 dino">
+        <div class="avatar" style="background: linear-gradient(135deg, #2b5876, #4e4376);">
+          <span style="font-weight:700;">D</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">donnyo60</div>
+          <div class="user-suggest-sub">🦕🦕</div>
+          <div class="user-suggest-followers">90 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="yogipangestu6793 yogi pangestu">
+        <div class="avatar" style="background: linear-gradient(135deg, #6b3e26, #b8734b);">
+          <span style="font-weight:700;">YP</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">yogipangestu6793</div>
+          <div class="user-suggest-sub">Yogi Pangestu, S.H.</div>
+          <div class="user-suggest-followers">112 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="drumboi dwight sterling">
+        <div class="avatar" style="background: linear-gradient(135deg, #22303c, #4b6584);">
+          <span style="font-weight:700;">DS</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">drumboi</div>
+          <div class="user-suggest-sub">Dwight Sterling</div>
+          <div class="user-suggest-followers">183 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="wira.ty wira tri yoga">
+        <div class="avatar" style="background: linear-gradient(135deg, #4b6cb7, #182848);">
+          <span style="font-weight:700;">W</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">wira.ty</div>
+          <div class="user-suggest-sub">Wira Tri Yoga</div>
+          <div class="user-suggest-followers">25 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+
+      <div class="user-suggest-item" data-search="hno.2c hanadi">
+        <div class="avatar" style="background: linear-gradient(135deg, #836953, #c89d7c);">
+          <span style="font-weight:700;">H</span>
+        </div>
+        <div class="user-suggest-info">
+          <div class="user-suggest-name">hno.2c</div>
+          <div class="user-suggest-sub">✨𝐻𝐴𝑁𝐴𝐷𝐼✨</div>
+          <div class="user-suggest-followers">306 pengikut</div>
+        </div>
+        <button class="btn-pill-white js-follow">Ikuti</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Bottom Navbar -->
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <img src="asset/nav-home.jpg" alt="Home" width="24" height="24" class="icon-img">
+      </a>
+      <a href="cari.html" class="nav-link active" aria-label="Cari">
+        <img src="asset/nav-search-active.jpg" alt="Cari" width="24" height="24" class="icon-img">
+      </a>
+      <a href="utas-baru.html" class="nav-link" aria-label="Utas baru">
+        <span class="nav-create-pill">
+          <img src="asset/nav-plus.jpg" alt="Utas baru" width="20" height="20" class="icon-img">
+        </span>
+      </a>
+      <a href="aktivitas.html" class="nav-link" aria-label="Aktivitas">
+        <img src="asset/nav-heart.jpg" alt="Aktivitas" width="24" height="24" class="icon-img">
+        <span class="nav-dot"></span>
+      </a>
+      <a href="profil.html" class="nav-link" aria-label="Profil">
+        <img src="asset/nav-profile.jpg" alt="Profil" width="24" height="24" class="icon-img">
+        <span class="nav-dot"></span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('searchInput');
+      const items = document.querySelectorAll('.user-suggest-item');
+
+      searchInput.addEventListener('input', function () {
+        const q = this.value.trim().toLowerCase();
+        items.forEach(item => {
+          const text = item.dataset.search || '';
+          item.style.display = text.includes(q) ? 'flex' : 'none';
+        });
+      });
+
+      document.querySelectorAll('.js-follow').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const isFollowing = this.classList.toggle('following');
+          this.textContent = isFollowing ? 'Mengikuti' : 'Ikuti';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
